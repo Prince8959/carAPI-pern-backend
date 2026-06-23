@@ -1,0 +1,27 @@
+{
+  "name": "pern-cc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch expressjs/server.js",
+    "start:postgresql": "node postgresql/server.js",
+    "dev:postgresql": "node --watch postgresql/server.js",
+    "drizzle:generate": "npx drizzle-kit generate --config ./drizzle.config.js",
+    "drizzle:migrate": "npx drizzle-kit migrate --config ./drizzle.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10"
+  }
+}
